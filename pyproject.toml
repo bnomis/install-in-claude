@@ -3,10 +3,8 @@ name = "install-in-claude"
 version = "0.1.0"
 description = "Link a project's Claude Code files into ~/.claude and merge its settings.json entries"
 readme = "README.md"
-requires-python = ">=3.14"
-dependencies = [
-    "cappa>=0.33.0",
-]
+requires-python = ">=3.14,<3.15"
+dependencies = ["cappa>=0.33.0"]
 
 [project.scripts]
 install-in-claude = "install_in_claude.cli:main"
@@ -19,10 +17,7 @@ build-backend = "hatchling.build"
 packages = ["src/install_in_claude"]
 
 [dependency-groups]
-dev = [
-    "pytest>=9.2.0",
-    "ruff==0.17.4",
-]
+dev = ["pytest>=9.2.0", "ruff==0.17.4"]
 
 [tool.pytest.ini_options]
 testpaths = ["src/tests"]
@@ -42,16 +37,7 @@ quote-style = "single"
 # S: bandit
 # SIM: flake8-simplify
 # TID: tidy imports
-select = [
-    "B",
-    "E",
-    "F",
-    "I",
-    "ICN",
-    "S",
-    "SIM",
-    "TID",
-]
+select = ["B", "E", "F", "I", "ICN", "S", "SIM", "TID"]
 # E501: line length is left to the formatter
 # SIM108: an if-else block can read better than a ternary
 ignore = ["E501", "SIM108"]
